@@ -11,6 +11,54 @@ if(!(window.__NATIVE_SHELL__===true||/FleetShell\/[0-9]/.test(navigator.userAgen
 <link rel="stylesheet" href="../assets/cw.css">
 <script>if(/[?&]embed=1(&|$)/.test(window.location.search))document.documentElement.classList.add("cw-embed");</script>
 <style>:root{--cw-accent:#0e7490;--cw-border:#d9e8ea;}</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I work out a percentage of a number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply the number by the percentage and divide by 100. For 20% of 150: 150 x 20 / 100 = 30."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I find what percentage one number is of another?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide the part by the whole and multiply by 100. For 45 out of 180: 45 / 180 x 100 = 25%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I add a percentage to a price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply the price by 1 plus the percentage as a decimal. To add 15% to $80: 80 x 1.15 = $92."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between percent change and percentage points?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Percent change is relative to the starting value; percentage points are the plain difference between two percentages. Going from 20% to 30% is a 10 percentage-point rise but a 50% increase."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I do percentages without a calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. 10% is the number divided by 10, and most percentages build from 10% and 1%."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="cw" data-cw>
@@ -144,6 +192,55 @@ function calc(){
 }
 window.cwCalc=calc;
 </script>
+
+
+<section class="nn-card nn-quick-answer">
+<h2>The short answer</h2>
+<p><strong>20% of 150 is 30.</strong> A percentage is a part of 100: to find X% of a number, multiply the number by X and divide by 100. So 150 &times; 20 &divide; 100 = 30. The calculator above does all six percentage jobs &mdash; percent of, number as a percent, increase, decrease, change and difference &mdash; with the working shown.</p>
+<p><a href="../tools/percentage-calculator.html">Use the percentage calculator</a> &middot; <a href="../guides/work-out-percentages-without-a-calculator.html">Work out percentages without a calculator</a></p>
+</section>
+<section class="nn-card">
+<h2>How the six percentage calculations work</h2>
+<table class="nn-table">
+<thead><tr><th>Calculation</th><th>Formula</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>X% of a number</td><td>number &times; X &divide; 100</td><td>20% of 150 = 30</td></tr>
+<tr><td>A number as a % of another</td><td>part &divide; whole &times; 100</td><td>45 is 25% of 180</td></tr>
+<tr><td>Increase by X%</td><td>number &times; (1 + X &divide; 100)</td><td>80 increased by 15% = 92</td></tr>
+<tr><td>Decrease by X%</td><td>number &times; (1 &minus; X &divide; 100)</td><td>200 decreased by 30% = 140</td></tr>
+<tr><td>Percent change</td><td>(new &minus; old) &divide; old &times; 100</td><td>50 to 65 is +30%</td></tr>
+<tr><td>Difference as a %</td><td>|a &minus; b| &divide; base &times; 100</td><td>40 vs 55 differs by 37.5% of 40</td></tr>
+</tbody>
+</table>
+</section>
+<section class="nn-card">
+<h2>Method &amp; worked example</h2>
+<p>Every percentage problem is one of two questions: <strong>how much is X% of this?</strong> or <strong>what percent is this of that?</strong> Both use the same idea &mdash; a percent is a fraction out of 100. For "20% of 150", write 20% as 20 &divide; 100 = 0.20, then multiply: 150 &times; 0.20 = 30. For an increase, add the percentage first: 15% of 80 is 12, so 80 + 12 = 92. The calculator shows each step so you can check it by hand.</p>
+</section>
+<section class="nn-card">
+<h2>Another worked example</h2>
+<p>A shop price rises from $50 to $65. The change is $15 on a starting price of $50, so the percent change is 15 &divide; 50 &times; 100 = <strong>30%</strong>. The sign matters: a rise is positive, a fall is negative &mdash; $65 down to $50 is a 23.1% decrease (15 &divide; 65 &times; 100).</p>
+</section>
+<section class="nn-card">
+<h2>Percentages you meet every day</h2>
+<p><strong>Sale prices.</strong> 25% off an $80 jacket means you pay 75% of the price: 80 &times; 0.75 = <strong>$60</strong>. <strong>Tips.</strong> An 18% tip on a $45 meal is 45 &times; 0.18 = <strong>$8.10</strong>. <strong>Sales tax.</strong> 8% tax on a $120 item adds 120 &times; 0.08 = $9.60, for a total of $129.60. <strong>Interest.</strong> $1,000 at 5% simple interest earns $50 in a year. The same three moves &mdash; find the percent, add it, or subtract it &mdash; cover almost every percentage you will ever need.</p>
+</section>
+<section class="nn-card">
+<h2>Reading a percentage problem in three steps</h2>
+<p>First, <strong>name the part and the whole</strong>: in "45 is what percent of 180?", 45 is the part and 180 is the whole. Second, <strong>pick the formula</strong>: part &divide; whole &times; 100 gives 45 &divide; 180 &times; 100 = 25%. Third, <strong>sanity-check with 10%</strong>: 10% of 180 is 18, so 25% should be a bit more than twice that &mdash; 45 is, so the answer is plausible. If your estimate and your calculation disagree by a wide margin, you probably divided the wrong way round.</p>
+</section>
+<section class="nn-card">
+<h2>Common mistakes</h2>
+<p>Two errors cause most wrong answers. First, <strong>adding percentages</strong>: two 10% increases are not a 20% increase &mdash; the second 10% applies to the already-increased amount (100 &rarr; 110 &rarr; 121, a 21% rise). Second, <strong>mixing up "percent of" and "percent change"</strong>: 30 is 20% of 150, but going from 150 to 180 is a 20% increase &mdash; same number, different question, so check which one you are being asked.</p>
+</section>
+<section class="nn-card">
+<h2>Frequently asked questions</h2>
+<details><summary>How do I work out a percentage of a number?</summary><p>Multiply the number by the percentage and divide by 100. For 20% of 150: 150 &times; 20 &divide; 100 = 30.</p></details>
+<details><summary>How do I find what percentage one number is of another?</summary><p>Divide the part by the whole and multiply by 100. For 45 out of 180: 45 &divide; 180 &times; 100 = 25%.</p></details>
+<details><summary>How do I add a percentage to a price?</summary><p>Multiply the price by 1 plus the percentage as a decimal. To add 15% to $80: 80 &times; 1.15 = $92.</p></details>
+<details><summary>What is the difference between percent change and percentage points?</summary><p>Percent change is relative to the starting value; percentage points are the plain difference between two percentages. Going from 20% to 30% is a 10 percentage-point rise but a 50% increase.</p></details>
+<details><summary>Can I do percentages without a calculator?</summary><p>Yes &mdash; 10% is just the number divided by 10, and most percentages build from 10% and 1%. See our guide on <a href="../guides/work-out-percentages-without-a-calculator.html">working out percentages without a calculator</a>.</p></details>
+</section>
 
 <div class="nn-ad nn-ad-bottom" data-w="300" data-h="250"><div class="nn-ad-label">Advertisement</div></div>
 <footer class="site-footer"><div class="wrap"><div>© 2026 Clear Math</div><div><a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../index.html">All tools</a> · <a href="../calculators.html">Calculators</a> · <a href="../embed.html">Embed</a> · <a href="../partnerships.html">Partnerships</a> · <a href="../creator-roi-calculators.html">Creator ROI</a></div></div></footer>
