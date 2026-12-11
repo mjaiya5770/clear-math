@@ -178,4 +178,5 @@
   <url><loc>https://clearmath.net/about.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://clearmath.net/contact.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://clearmath.net/guides/how-gpa-works.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://clearmath.net/api.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
